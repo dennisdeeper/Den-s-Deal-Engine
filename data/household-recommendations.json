@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-05T15:53:00.458608Z",
+  "generatedAt": "2026-12-06T15:54:59.711432Z",
   "mode": "persistent-recommendations",
   "automation": {
     "dailyRecheck": true,
-    "discoveryRun": false,
+    "discoveryRun": true,
     "discoveredCount": 0,
-    "sources": []
+    "sources": [
+      {
+        "url": "https://www.meaco.com/collections/compressor-dehumidifiers",
+        "ok": true,
+        "links": 3
+      },
+      {
+        "url": "https://www.lakeland.co.uk/collections/drysoon",
+        "ok": true,
+        "links": 0
+      },
+      {
+        "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires",
+        "ok": true,
+        "links": 8
+      }
+    ]
   },
   "items": [
     {
@@ -19,7 +35,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-05T15:52:51.489486Z",
+      "lastCheckedAt": "2026-12-06T15:54:42.645231Z",
       "summary": "Checked tray-style option for cats that actually walk across the mat when leaving the litter box.",
       "image": "https://media.zooplus.com/bilder/9/400/203606_pla_schulze_katzentoilettenvorleger_soft_touch_track_matt_hs1_9.jpg",
       "price": 25.69,
@@ -38,7 +54,7 @@
       "tier": "alternative",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-05T15:52:53.295736Z",
+      "lastCheckedAt": "2026-12-06T15:54:44.002532Z",
       "summary": "Compatibility-specific alternative for Litter-Robot 4 owners, combining easier access with a textured exit route.",
       "image": "https://images.litter-robot.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/r/lr4_ramp_black_1.png",
       "price": 65.0,
@@ -56,13 +72,13 @@
       "retailer": "Zooplus",
       "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires/litter_box_mats/593253",
       "image": "https://media.zooplus.com/bilder/8/400/71424_pla_canadian_cat_company_zaubermatte_select_hs_xxc10230_8.jpg",
-      "price": 18.79,
+      "price": 18.99,
       "availability": "In stock",
       "state": "current",
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:01.668659Z",
-      "lastCheckedAt": "2026-12-05T15:52:53.425985Z",
+      "lastCheckedAt": "2026-12-06T15:54:45.265786Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 18.79
@@ -81,7 +97,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:25.261956Z",
-      "lastCheckedAt": "2026-12-05T15:52:54.317957Z",
+      "lastCheckedAt": "2026-12-06T15:54:46.715205Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 12.23
@@ -94,16 +110,16 @@
       "retailer": "Zooplus",
       "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires/litter_box_mats/2119593",
       "image": "https://media.zooplus.com/bilder/2/400/314903_pla_kooa_antibakterieller_toilettenvorleger_fg_5272_2.jpg",
-      "price": 19.43,
+      "price": 19.35,
       "availability": "In stock",
       "state": "current",
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:26.860996Z",
-      "lastCheckedAt": "2026-12-05T15:52:55.168735Z",
+      "lastCheckedAt": "2026-12-06T15:54:47.926451Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
-      "previousPrice": 19.35
+      "previousPrice": 19.43
     },
     {
       "id": "cat-litter-tracking-315505",
@@ -114,16 +130,16 @@
       "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires/litter_box_mats/315505",
       "image": "https://media.zooplus.com/bilder/2/400/51819_pla_katzentoilettenvorlegerxxlfg_dsc0757_2.jpg",
       "price": 2.99,
-      "availability": "In stock",
+      "availability": "Out of stock",
       "state": "previous",
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:48.562639Z",
-      "lastCheckedAt": "2026-12-05T15:52:55.742069Z",
+      "lastCheckedAt": "2026-12-06T15:54:49.320382Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 2.99,
-      "previousReason": "Superseded by newer checked alternatives",
+      "previousReason": "Currently unavailable",
       "checkError": "HTTP Error 503: Service Temporarily Unavailable"
     },
     {
@@ -140,7 +156,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:51.172563Z",
-      "lastCheckedAt": "2026-12-05T15:52:56.341404Z",
+      "lastCheckedAt": "2026-12-06T15:54:50.394186Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 3.79,
@@ -160,7 +176,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:00.011675Z",
-      "lastCheckedAt": "2026-12-05T15:52:58.056215Z",
+      "lastCheckedAt": "2026-12-06T15:54:51.191402Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 1.69,
@@ -178,7 +194,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-05T15:52:58.840365Z",
+      "lastCheckedAt": "2026-12-06T15:54:52.653527Z",
       "summary": "Primary checked option for recurring indoor humidity in smaller homes and flats. A dehumidifier is not a fix for leaks or structural damp.",
       "image": "https://www.meaco.com/cdn/shop/files/1_LowEnergy12L_2034x2034_5040b9d6-e2e1-46c3-91a9-7b0ca0a1662e.png?v=1791995873&width=1920",
       "price": 189.99,
@@ -199,7 +215,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-05T15:52:59.496696Z",
+      "lastCheckedAt": "2026-12-06T15:54:53.274768Z",
       "summary": "Primary checked heated-airer option where the main problem is getting laundry dry indoors. Ventilation still matters because the moisture stays in the room.",
       "image": "https://www.lakeland.co.uk/cdn/shop/files/21736_1.jpg?v=1793810103&width=1920",
       "price": 99.99,
@@ -219,7 +235,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-05T15:52:59.844468Z",
+      "lastCheckedAt": "2026-12-06T15:54:53.701144Z",
       "summary": "Checked for many flat and pop-up drains. Drain shape and surface still need to be checked before purchase.",
       "image": "https://www.mykitsch.com/cdn/shop/files/65805-HairCatcher-Consumables-Gray-hero-1280x1280px_450x450.jpg?v=1774277077",
       "price": 10.0,
