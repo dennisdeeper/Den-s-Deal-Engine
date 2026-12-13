@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-12T22:37:43.537495Z",
+  "generatedAt": "2026-12-13T22:06:40.904334Z",
   "mode": "persistent-recommendations",
   "automation": {
     "dailyRecheck": true,
-    "discoveryRun": false,
+    "discoveryRun": true,
     "discoveredCount": 0,
-    "sources": []
+    "sources": [
+      {
+        "url": "https://www.meaco.com/collections/compressor-dehumidifiers",
+        "ok": true,
+        "links": 3
+      },
+      {
+        "url": "https://www.lakeland.co.uk/collections/drysoon",
+        "ok": true,
+        "links": 0
+      },
+      {
+        "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires",
+        "ok": true,
+        "links": 8
+      }
+    ]
   },
   "items": [
     {
@@ -19,7 +35,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-12T22:37:31.910494Z",
+      "lastCheckedAt": "2026-12-13T22:06:27.499046Z",
       "summary": "Checked tray-style option for cats that actually walk across the mat when leaving the litter box.",
       "image": "https://media.zooplus.com/bilder/9/400/203606_pla_schulze_katzentoilettenvorleger_soft_touch_track_matt_hs1_9.jpg",
       "price": 25.59,
@@ -41,7 +57,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:00.011675Z",
-      "lastCheckedAt": "2026-12-12T22:37:33.822880Z",
+      "lastCheckedAt": "2026-12-13T22:06:28.463464Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 1.69,
@@ -61,7 +77,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:01.668659Z",
-      "lastCheckedAt": "2026-12-12T22:37:35.536928Z",
+      "lastCheckedAt": "2026-12-13T22:06:29.223912Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 18.89
@@ -80,7 +96,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:25.261956Z",
-      "lastCheckedAt": "2026-12-12T22:37:37.416127Z",
+      "lastCheckedAt": "2026-12-13T22:06:30.466717Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 13.0
@@ -99,7 +115,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:26.860996Z",
-      "lastCheckedAt": "2026-12-12T22:37:38.054719Z",
+      "lastCheckedAt": "2026-12-13T22:06:31.123879Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 19.27
@@ -115,7 +131,7 @@
       "tier": "alternative",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-12T22:37:38.986889Z",
+      "lastCheckedAt": "2026-12-13T22:06:31.930847Z",
       "summary": "Compatibility-specific alternative for Litter-Robot 4 owners, combining easier access with a textured exit route.",
       "image": "https://images.litter-robot.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/r/lr4_ramp_black_1.png",
       "price": 65.0,
@@ -139,7 +155,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:48.562639Z",
-      "lastCheckedAt": "2026-12-12T22:37:39.098021Z",
+      "lastCheckedAt": "2026-12-13T22:06:33.173105Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 2.99,
@@ -160,7 +176,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:51.172563Z",
-      "lastCheckedAt": "2026-12-12T22:37:41.006495Z",
+      "lastCheckedAt": "2026-12-13T22:06:33.720441Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 3.79,
@@ -177,7 +193,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-12T22:37:41.728288Z",
+      "lastCheckedAt": "2026-12-13T22:06:34.593124Z",
       "summary": "Primary checked option for recurring indoor humidity in smaller homes and flats. A dehumidifier is not a fix for leaks or structural damp.",
       "image": "https://www.meaco.com/cdn/shop/files/1_LowEnergy12L_2034x2034_5040b9d6-e2e1-46c3-91a9-7b0ca0a1662e.png?v=1791995873&width=1920",
       "price": 189.99,
@@ -198,7 +214,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-12T22:37:42.297607Z",
+      "lastCheckedAt": "2026-12-13T22:06:35.049042Z",
       "summary": "Primary checked heated-airer option where the main problem is getting laundry dry indoors. Ventilation still matters because the moisture stays in the room.",
       "image": "https://www.lakeland.co.uk/cdn/shop/files/21736_1.jpg?v=1793810103&width=1920",
       "price": 99.99,
@@ -218,7 +234,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-12T22:37:42.570100Z",
+      "lastCheckedAt": "2026-12-13T22:06:35.366074Z",
       "summary": "Checked for many flat and pop-up drains. Drain shape and surface still need to be checked before purchase.",
       "image": "https://www.mykitsch.com/cdn/shop/files/65805-HairCatcher-Consumables-Gray-hero-1280x1280px_450x450.jpg?v=1774277077",
       "price": 10.0,
