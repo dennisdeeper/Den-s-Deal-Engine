@@ -1,11 +1,27 @@
 {
-  "generatedAt": "2026-12-19T12:40:15.824875Z",
+  "generatedAt": "2026-12-20T12:46:18.377829Z",
   "mode": "persistent-recommendations",
   "automation": {
     "dailyRecheck": true,
-    "discoveryRun": false,
+    "discoveryRun": true,
     "discoveredCount": 0,
-    "sources": []
+    "sources": [
+      {
+        "url": "https://www.meaco.com/collections/compressor-dehumidifiers",
+        "ok": true,
+        "links": 3
+      },
+      {
+        "url": "https://www.lakeland.co.uk/collections/drysoon",
+        "ok": true,
+        "links": 0
+      },
+      {
+        "url": "https://www.zooplus.co.uk/shop/cats/cat_litter_litter_boxes/deo_accessoires",
+        "ok": true,
+        "links": 8
+      }
+    ]
   },
   "items": [
     {
@@ -19,13 +35,13 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-19T12:40:09.458561Z",
+      "lastCheckedAt": "2026-12-20T12:46:05.447267Z",
       "summary": "Checked tray-style option for cats that actually walk across the mat when leaving the litter box.",
       "image": "https://media.zooplus.com/bilder/9/400/203606_pla_schulze_katzentoilettenvorleger_soft_touch_track_matt_hs1_9.jpg",
       "price": 22.39,
       "availability": "In stock",
       "lastCheckOk": true,
-      "previousPrice": 25.59
+      "previousPrice": 22.39
     },
     {
       "id": "litter-robot-4-ramp",
@@ -38,7 +54,7 @@
       "tier": "alternative",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-19T12:40:10.164334Z",
+      "lastCheckedAt": "2026-12-20T12:46:06.090588Z",
       "summary": "Compatibility-specific alternative for Litter-Robot 4 owners, combining easier access with a textured exit route.",
       "image": "https://images.litter-robot.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/l/r/lr4_ramp_black_1.png",
       "price": 65.0,
@@ -62,7 +78,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:00.011675Z",
-      "lastCheckedAt": "2026-12-19T12:40:10.221871Z",
+      "lastCheckedAt": "2026-12-20T12:46:06.213076Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 1.69,
@@ -82,7 +98,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-04T14:28:01.668659Z",
-      "lastCheckedAt": "2026-12-19T12:40:10.993654Z",
+      "lastCheckedAt": "2026-12-20T12:46:08.781800Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 19.09
@@ -101,10 +117,10 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:26.860996Z",
-      "lastCheckedAt": "2026-12-19T12:40:11.541796Z",
+      "lastCheckedAt": "2026-12-20T12:46:09.460453Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
-      "previousPrice": 19.27
+      "previousPrice": 22.89
     },
     {
       "id": "cat-litter-tracking-315505",
@@ -120,7 +136,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:48.562639Z",
-      "lastCheckedAt": "2026-12-19T12:40:12.313364Z",
+      "lastCheckedAt": "2026-12-20T12:46:10.045864Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 2.99,
@@ -141,7 +157,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-01T13:27:51.172563Z",
-      "lastCheckedAt": "2026-12-19T12:40:12.847988Z",
+      "lastCheckedAt": "2026-12-20T12:46:10.645874Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 3.89,
@@ -161,7 +177,7 @@
       "tier": "alternative",
       "sourceType": "discovered",
       "firstSeenAt": "2026-10-11T13:21:25.261956Z",
-      "lastCheckedAt": "2026-12-19T12:40:13.599218Z",
+      "lastCheckedAt": "2026-12-20T12:46:11.300498Z",
       "lastCheckOk": true,
       "summary": "Newly checked litter-tracking alternative. Effectiveness depends on whether the cat actually walks across the mat and on litter type.",
       "previousPrice": 15.39,
@@ -178,7 +194,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-19T12:40:14.490674Z",
+      "lastCheckedAt": "2026-12-20T12:46:12.259348Z",
       "summary": "Primary checked option for recurring indoor humidity in smaller homes and flats. A dehumidifier is not a fix for leaks or structural damp.",
       "image": "https://www.meaco.com/cdn/shop/files/1_LowEnergy12L_2034x2034_5040b9d6-e2e1-46c3-91a9-7b0ca0a1662e.png?v=1791995873&width=1920",
       "price": 189.99,
@@ -199,7 +215,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-19T12:40:14.939144Z",
+      "lastCheckedAt": "2026-12-20T12:46:12.711711Z",
       "summary": "Primary checked heated-airer option where the main problem is getting laundry dry indoors. Ventilation still matters because the moisture stays in the room.",
       "image": "https://www.lakeland.co.uk/cdn/shop/files/21736_1.jpg?v=1793810103&width=1920",
       "price": 133.33,
@@ -219,7 +235,7 @@
       "tier": "primary",
       "sourceType": "curated",
       "firstSeenAt": "2026-10-01T13:20:00Z",
-      "lastCheckedAt": "2026-12-19T12:40:15.274943Z",
+      "lastCheckedAt": "2026-12-20T12:46:13.117794Z",
       "summary": "Checked for many flat and pop-up drains. Drain shape and surface still need to be checked before purchase.",
       "image": "https://www.mykitsch.com/cdn/shop/files/65805-HairCatcher-Consumables-Gray-hero-1280x1280px.jpg?v=1774277077&width=1920",
       "price": 10.0,
